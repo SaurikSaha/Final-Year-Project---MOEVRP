@@ -1,0 +1,18 @@
+Execution 1 HV: 2107549.00
+Execution 2 HV: 3990042.00
+Execution 3 HV: 3143297.00
+Execution 4 HV: 3144335.00
+Execution 5 HV: 2903879.00
+Execution 6 HV: 3017060.00
+Execution 7 HV: 3767132.00
+Execution 8 HV: 3057730.00
+Execution 9 HV: 2251974.00
+Execution 10 HV: 3152251.00
+Execution 11 HV: 2571206.00
+Execution 12 HV: 2997601.00
+Execution 13 HV: 2996217.00
+Execution 14 HV: 3062454.00
+Execution 15 HV: 3182908.00
+---------------------------------------------
+Average Hypervolume for 15 Executions: 3023042.33
+

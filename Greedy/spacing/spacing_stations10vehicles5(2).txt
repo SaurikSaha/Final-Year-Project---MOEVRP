@@ -1,0 +1,18 @@
+Execution 1 Spacing: 0
+Execution 2 Spacing: 26.4001
+Execution 3 Spacing: 0
+Execution 4 Spacing: 72.1859
+Execution 5 Spacing: 69.7728
+Execution 6 Spacing: 45.0796
+Execution 7 Spacing: 51.3829
+Execution 8 Spacing: 56.6392
+Execution 9 Spacing: 66.7772
+Execution 10 Spacing: 37.282
+Execution 11 Spacing: 37.2612
+Execution 12 Spacing: 28.5502
+Execution 13 Spacing: 45.0333
+Execution 14 Spacing: 38.9456
+Execution 15 Spacing: 50.2345
+---------------------------------------------
+Average Spacing (15 Executions): 41.703
+

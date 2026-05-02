@@ -1,0 +1,18 @@
+Execution 1 GD: 1.905159
+Execution 2 GD: 1.783650
+Execution 3 GD: 2.053306
+Execution 4 GD: 2.296193
+Execution 5 GD: 3.850028
+Execution 6 GD: 1.821401
+Execution 7 GD: 4.239700
+Execution 8 GD: 1.647688
+Execution 9 GD: 2.185107
+Execution 10 GD: 2.774704
+Execution 11 GD: 4.109440
+Execution 12 GD: 5.827521
+Execution 13 GD: 2.069432
+Execution 14 GD: 1.386541
+Execution 15 GD: 2.595067
+---------------------------------------------
+Average GD for 15 Executions: 2.702996
+

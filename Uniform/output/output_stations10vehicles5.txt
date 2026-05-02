@@ -1,0 +1,274 @@
+Execution 1 Pareto Optimal Solutions:
+  Sol 1: Time 404 | Cost 274
+  Sol 2: Time 878 | Cost 76
+  Sol 3: Time 454 | Cost 203
+  Sol 4: Time 486 | Cost 146
+  Sol 5: Time 639 | Cost 106
+  Sol 6: Time 791 | Cost 82
+  Sol 7: Time 727 | Cost 100
+  Sol 8: Time 580 | Cost 129
+  Sol 9: Time 468 | Cost 171
+  Sol 10: Time 457 | Cost 173
+  Sol 11: Time 739 | Cost 96
+  Sol 12: Time 620 | Cost 129
+  Sol 13: Time 777 | Cost 90
+  Sol 14: Time 633 | Cost 117
+  Sol 15: Time 631 | Cost 128
+  Sol 16: Time 462 | Cost 172
+  Sol 17: Time 468 | Cost 171
+Execution time: 92 ms
+---------------------------------------------
+Execution 2 Pareto Optimal Solutions:
+  Sol 1: Time 955 | Cost 74
+  Sol 2: Time 918 | Cost 76
+  Sol 3: Time 878 | Cost 76
+  Sol 4: Time 791 | Cost 82
+  Sol 5: Time 784 | Cost 88
+  Sol 6: Time 777 | Cost 90
+  Sol 7: Time 739 | Cost 96
+  Sol 8: Time 727 | Cost 100
+  Sol 9: Time 639 | Cost 106
+  Sol 10: Time 633 | Cost 117
+  Sol 11: Time 631 | Cost 128
+  Sol 12: Time 620 | Cost 129
+  Sol 13: Time 580 | Cost 129
+  Sol 14: Time 486 | Cost 146
+Execution time: 92 ms
+---------------------------------------------
+Execution 3 Pareto Optimal Solutions:
+  Sol 1: Time 404 | Cost 274
+  Sol 2: Time 955 | Cost 74
+  Sol 3: Time 454 | Cost 203
+  Sol 4: Time 585 | Cost 136
+  Sol 5: Time 486 | Cost 146
+  Sol 6: Time 639 | Cost 106
+  Sol 7: Time 727 | Cost 100
+  Sol 8: Time 878 | Cost 76
+  Sol 9: Time 791 | Cost 82
+  Sol 10: Time 457 | Cost 173
+  Sol 11: Time 468 | Cost 171
+  Sol 12: Time 739 | Cost 96
+  Sol 13: Time 777 | Cost 90
+  Sol 14: Time 620 | Cost 129
+  Sol 15: Time 633 | Cost 117
+  Sol 16: Time 608 | Cost 131
+  Sol 17: Time 784 | Cost 88
+  Sol 18: Time 613 | Cost 130
+  Sol 19: Time 619 | Cost 129
+  Sol 20: Time 462 | Cost 172
+  Sol 21: Time 468 | Cost 171
+Execution time: 97 ms
+---------------------------------------------
+Execution 4 Pareto Optimal Solutions:
+  Sol 1: Time 955 | Cost 74
+  Sol 2: Time 918 | Cost 76
+  Sol 3: Time 878 | Cost 76
+  Sol 4: Time 791 | Cost 82
+  Sol 5: Time 784 | Cost 88
+  Sol 6: Time 777 | Cost 90
+  Sol 7: Time 739 | Cost 96
+  Sol 8: Time 727 | Cost 100
+  Sol 9: Time 639 | Cost 106
+  Sol 10: Time 633 | Cost 117
+  Sol 11: Time 580 | Cost 129
+  Sol 12: Time 486 | Cost 146
+Execution time: 101 ms
+---------------------------------------------
+Execution 5 Pareto Optimal Solutions:
+  Sol 1: Time 964 | Cost 74
+  Sol 2: Time 918 | Cost 76
+  Sol 3: Time 918 | Cost 76
+  Sol 4: Time 887 | Cost 77
+  Sol 5: Time 791 | Cost 82
+  Sol 6: Time 784 | Cost 88
+  Sol 7: Time 777 | Cost 90
+  Sol 8: Time 739 | Cost 96
+  Sol 9: Time 727 | Cost 100
+  Sol 10: Time 639 | Cost 106
+  Sol 11: Time 633 | Cost 117
+  Sol 12: Time 631 | Cost 128
+  Sol 13: Time 580 | Cost 129
+  Sol 14: Time 486 | Cost 146
+Execution time: 90 ms
+---------------------------------------------
+Execution 6 Pareto Optimal Solutions:
+  Sol 1: Time 955 | Cost 74
+  Sol 2: Time 918 | Cost 76
+  Sol 3: Time 878 | Cost 76
+  Sol 4: Time 791 | Cost 82
+  Sol 5: Time 784 | Cost 88
+  Sol 6: Time 777 | Cost 90
+  Sol 7: Time 739 | Cost 96
+  Sol 8: Time 727 | Cost 100
+  Sol 9: Time 639 | Cost 106
+  Sol 10: Time 633 | Cost 117
+  Sol 11: Time 620 | Cost 129
+  Sol 12: Time 580 | Cost 129
+  Sol 13: Time 486 | Cost 146
+Execution time: 98 ms
+---------------------------------------------
+Execution 7 Pareto Optimal Solutions:
+  Sol 1: Time 955 | Cost 74
+  Sol 2: Time 918 | Cost 76
+  Sol 3: Time 878 | Cost 76
+  Sol 4: Time 791 | Cost 82
+  Sol 5: Time 784 | Cost 88
+  Sol 6: Time 777 | Cost 90
+  Sol 7: Time 739 | Cost 96
+  Sol 8: Time 727 | Cost 100
+  Sol 9: Time 639 | Cost 106
+  Sol 10: Time 633 | Cost 117
+  Sol 11: Time 631 | Cost 128
+  Sol 12: Time 620 | Cost 129
+  Sol 13: Time 580 | Cost 129
+  Sol 14: Time 486 | Cost 146
+  Sol 15: Time 457 | Cost 173
+Execution time: 88 ms
+---------------------------------------------
+Execution 8 Pareto Optimal Solutions:
+  Sol 1: Time 454 | Cost 203
+  Sol 2: Time 955 | Cost 74
+  Sol 3: Time 486 | Cost 146
+  Sol 4: Time 580 | Cost 129
+  Sol 5: Time 639 | Cost 106
+  Sol 6: Time 457 | Cost 173
+  Sol 7: Time 468 | Cost 171
+  Sol 8: Time 727 | Cost 100
+  Sol 9: Time 878 | Cost 76
+  Sol 10: Time 791 | Cost 82
+  Sol 11: Time 739 | Cost 96
+  Sol 12: Time 633 | Cost 117
+  Sol 13: Time 631 | Cost 128
+  Sol 14: Time 918 | Cost 76
+  Sol 15: Time 620 | Cost 129
+  Sol 16: Time 777 | Cost 90
+  Sol 17: Time 784 | Cost 88
+  Sol 18: Time 462 | Cost 172
+  Sol 19: Time 468 | Cost 171
+Execution time: 90 ms
+---------------------------------------------
+Execution 9 Pareto Optimal Solutions:
+  Sol 1: Time 918 | Cost 76
+  Sol 2: Time 878 | Cost 76
+  Sol 3: Time 791 | Cost 82
+  Sol 4: Time 784 | Cost 88
+  Sol 5: Time 777 | Cost 90
+  Sol 6: Time 739 | Cost 96
+  Sol 7: Time 727 | Cost 100
+  Sol 8: Time 639 | Cost 106
+  Sol 9: Time 633 | Cost 117
+  Sol 10: Time 620 | Cost 129
+  Sol 11: Time 580 | Cost 129
+  Sol 12: Time 486 | Cost 146
+Execution time: 85 ms
+---------------------------------------------
+Execution 10 Pareto Optimal Solutions:
+  Sol 1: Time 486 | Cost 146
+  Sol 2: Time 955 | Cost 74
+  Sol 3: Time 580 | Cost 129
+  Sol 4: Time 639 | Cost 106
+  Sol 5: Time 878 | Cost 76
+  Sol 6: Time 791 | Cost 82
+  Sol 7: Time 727 | Cost 100
+  Sol 8: Time 633 | Cost 117
+  Sol 9: Time 739 | Cost 96
+  Sol 10: Time 777 | Cost 90
+  Sol 11: Time 631 | Cost 128
+  Sol 12: Time 918 | Cost 76
+  Sol 13: Time 784 | Cost 88
+  Sol 14: Time 620 | Cost 129
+Execution time: 85 ms
+---------------------------------------------
+Execution 11 Pareto Optimal Solutions:
+  Sol 1: Time 912 | Cost 78
+  Sol 2: Time 881 | Cost 81
+  Sol 3: Time 808 | Cost 85
+  Sol 4: Time 796 | Cost 88
+  Sol 5: Time 777 | Cost 90
+  Sol 6: Time 739 | Cost 96
+  Sol 7: Time 727 | Cost 100
+  Sol 8: Time 639 | Cost 106
+  Sol 9: Time 620 | Cost 129
+  Sol 10: Time 580 | Cost 129
+  Sol 11: Time 506 | Cost 171
+  Sol 12: Time 468 | Cost 171
+  Sol 13: Time 468 | Cost 171
+  Sol 14: Time 462 | Cost 172
+  Sol 15: Time 457 | Cost 173
+  Sol 16: Time 454 | Cost 203
+  Sol 17: Time 404 | Cost 274
+Execution time: 86 ms
+---------------------------------------------
+Execution 12 Pareto Optimal Solutions:
+  Sol 1: Time 955 | Cost 74
+  Sol 2: Time 918 | Cost 76
+  Sol 3: Time 878 | Cost 76
+  Sol 4: Time 871 | Cost 82
+  Sol 5: Time 865 | Cost 85
+  Sol 6: Time 796 | Cost 88
+  Sol 7: Time 785 | Cost 93
+  Sol 8: Time 779 | Cost 96
+  Sol 9: Time 739 | Cost 96
+  Sol 10: Time 727 | Cost 100
+  Sol 11: Time 724 | Cost 111
+  Sol 12: Time 644 | Cost 112
+  Sol 13: Time 633 | Cost 117
+  Sol 14: Time 631 | Cost 128
+  Sol 15: Time 620 | Cost 129
+  Sol 16: Time 580 | Cost 129
+  Sol 17: Time 486 | Cost 146
+Execution time: 86 ms
+---------------------------------------------
+Execution 13 Pareto Optimal Solutions:
+  Sol 1: Time 955 | Cost 74
+  Sol 2: Time 918 | Cost 76
+  Sol 3: Time 878 | Cost 76
+  Sol 4: Time 791 | Cost 82
+  Sol 5: Time 784 | Cost 88
+  Sol 6: Time 777 | Cost 90
+  Sol 7: Time 739 | Cost 96
+  Sol 8: Time 727 | Cost 100
+  Sol 9: Time 639 | Cost 106
+  Sol 10: Time 633 | Cost 117
+  Sol 11: Time 631 | Cost 128
+  Sol 12: Time 620 | Cost 129
+  Sol 13: Time 580 | Cost 129
+  Sol 14: Time 486 | Cost 146
+Execution time: 86 ms
+---------------------------------------------
+Execution 14 Pareto Optimal Solutions:
+  Sol 1: Time 955 | Cost 74
+  Sol 2: Time 878 | Cost 76
+  Sol 3: Time 791 | Cost 82
+  Sol 4: Time 784 | Cost 88
+  Sol 5: Time 777 | Cost 90
+  Sol 6: Time 772 | Cost 98
+  Sol 7: Time 767 | Cost 99
+  Sol 8: Time 766 | Cost 100
+  Sol 9: Time 727 | Cost 100
+  Sol 10: Time 639 | Cost 106
+  Sol 11: Time 633 | Cost 117
+  Sol 12: Time 620 | Cost 129
+  Sol 13: Time 580 | Cost 129
+  Sol 14: Time 486 | Cost 146
+  Sol 15: Time 468 | Cost 171
+  Sol 16: Time 468 | Cost 171
+  Sol 17: Time 462 | Cost 172
+  Sol 18: Time 457 | Cost 173
+  Sol 19: Time 454 | Cost 203
+  Sol 20: Time 404 | Cost 274
+Execution time: 87 ms
+---------------------------------------------
+Execution 15 Pareto Optimal Solutions:
+  Sol 1: Time 486 | Cost 146
+  Sol 2: Time 878 | Cost 76
+  Sol 3: Time 580 | Cost 129
+  Sol 4: Time 727 | Cost 100
+  Sol 5: Time 791 | Cost 82
+  Sol 6: Time 639 | Cost 106
+  Sol 7: Time 633 | Cost 117
+  Sol 8: Time 777 | Cost 90
+  Sol 9: Time 739 | Cost 96
+  Sol 10: Time 620 | Cost 129
+Execution time: 82 ms
+---------------------------------------------

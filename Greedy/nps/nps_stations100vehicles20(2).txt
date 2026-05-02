@@ -1,0 +1,20 @@
+Execution 1 NPS: 2
+Execution 2 NPS: 2
+Execution 3 NPS: 3
+Execution 4 NPS: 2
+Execution 5 NPS: 1
+Execution 6 NPS: 3
+Execution 7 NPS: 5
+Execution 8 NPS: 3
+Execution 9 NPS: 1
+Execution 10 NPS: 1
+Execution 11 NPS: 2
+Execution 12 NPS: 1
+Execution 13 NPS: 2
+Execution 14 NPS: 2
+Execution 15 NPS: 1
+---------------------------------------------
+Mean NPS: 2.07
+Standard Deviation: 1.06
+Final Report: 2.07 +/- 1.06
+

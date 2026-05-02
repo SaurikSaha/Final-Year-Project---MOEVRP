@@ -1,0 +1,18 @@
+Execution 1 SM2: 0.000000
+Execution 2 SM2: 0.280950
+Execution 3 SM2: 0.000000
+Execution 4 SM2: 0.429757
+Execution 5 SM2: 0.467269
+Execution 6 SM2: 0.423257
+Execution 7 SM2: 0.293406
+Execution 8 SM2: 0.398971
+Execution 9 SM2: 0.515156
+Execution 10 SM2: 0.564431
+Execution 11 SM2: 0.332041
+Execution 12 SM2: 0.498553
+Execution 13 SM2: 0.376256
+Execution 14 SM2: 0.683486
+Execution 15 SM2: 0.302249
+---------------------------------------------
+Average Spread Metric 2 (15 Runs): 0.371052
+

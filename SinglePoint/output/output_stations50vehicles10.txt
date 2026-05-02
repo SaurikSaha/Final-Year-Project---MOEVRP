@@ -1,0 +1,167 @@
+Execution 1 Pareto Optimal Solutions:
+  Sol 1: Time 1696 | Cost 373
+  Sol 2: Time 1633 | Cost 396
+  Sol 3: Time 1630 | Cost 396
+  Sol 4: Time 1623 | Cost 397
+  Sol 5: Time 1605 | Cost 401
+  Sol 6: Time 1552 | Cost 409
+  Sol 7: Time 1551 | Cost 460
+Execution time: 167 ms
+---------------------------------------------
+Execution 2 Pareto Optimal Solutions:
+  Sol 1: Time 2064 | Cost 401
+  Sol 2: Time 1971 | Cost 404
+  Sol 3: Time 1907 | Cost 404
+  Sol 4: Time 1807 | Cost 421
+  Sol 5: Time 1754 | Cost 434
+  Sol 6: Time 1748 | Cost 489
+Execution time: 165 ms
+---------------------------------------------
+Execution 3 Pareto Optimal Solutions:
+  Sol 1: Time 2120 | Cost 436
+  Sol 2: Time 2108 | Cost 439
+  Sol 3: Time 2097 | Cost 439
+  Sol 4: Time 2033 | Cost 442
+  Sol 5: Time 1983 | Cost 447
+  Sol 6: Time 1945 | Cost 452
+  Sol 7: Time 1789 | Cost 465
+  Sol 8: Time 1780 | Cost 473
+Execution time: 164 ms
+---------------------------------------------
+Execution 4 Pareto Optimal Solutions:
+  Sol 1: Time 2121 | Cost 449
+  Sol 2: Time 2084 | Cost 450
+  Sol 3: Time 1898 | Cost 450
+Execution time: 176 ms
+---------------------------------------------
+Execution 5 Pareto Optimal Solutions:
+  Sol 1: Time 2017 | Cost 401
+  Sol 2: Time 1887 | Cost 403
+  Sol 3: Time 1882 | Cost 440
+  Sol 4: Time 1841 | Cost 444
+  Sol 5: Time 1837 | Cost 473
+  Sol 6: Time 1830 | Cost 478
+  Sol 7: Time 1820 | Cost 502
+Execution time: 159 ms
+---------------------------------------------
+Execution 6 Pareto Optimal Solutions:
+  Sol 1: Time 2036 | Cost 388
+  Sol 2: Time 2003 | Cost 412
+  Sol 3: Time 1998 | Cost 413
+  Sol 4: Time 1952 | Cost 413
+  Sol 5: Time 1947 | Cost 413
+  Sol 6: Time 1912 | Cost 424
+  Sol 7: Time 1901 | Cost 432
+  Sol 8: Time 1897 | Cost 432
+  Sol 9: Time 1880 | Cost 443
+  Sol 10: Time 1850 | Cost 455
+  Sol 11: Time 1781 | Cost 488
+  Sol 12: Time 1760 | Cost 488
+  Sol 13: Time 1672 | Cost 493
+  Sol 14: Time 1608 | Cost 512
+Execution time: 156 ms
+---------------------------------------------
+Execution 7 Pareto Optimal Solutions:
+  Sol 1: Time 2235 | Cost 516
+  Sol 2: Time 2078 | Cost 527
+  Sol 3: Time 2071 | Cost 530
+  Sol 4: Time 2002 | Cost 537
+  Sol 5: Time 1996 | Cost 548
+  Sol 6: Time 1878 | Cost 551
+  Sol 7: Time 1858 | Cost 590
+  Sol 8: Time 1809 | Cost 595
+Execution time: 159 ms
+---------------------------------------------
+Execution 8 Pareto Optimal Solutions:
+  Sol 1: Time 1938 | Cost 407
+  Sol 2: Time 1882 | Cost 408
+  Sol 3: Time 1878 | Cost 415
+  Sol 4: Time 1877 | Cost 419
+  Sol 5: Time 1867 | Cost 425
+  Sol 6: Time 1765 | Cost 433
+  Sol 7: Time 1751 | Cost 435
+  Sol 8: Time 1749 | Cost 435
+  Sol 9: Time 1744 | Cost 446
+  Sol 10: Time 1744 | Cost 446
+  Sol 11: Time 1677 | Cost 494
+  Sol 12: Time 1660 | Cost 505
+Execution time: 155 ms
+---------------------------------------------
+Execution 9 Pareto Optimal Solutions:
+  Sol 1: Time 2065 | Cost 379
+  Sol 2: Time 2061 | Cost 394
+  Sol 3: Time 2054 | Cost 396
+  Sol 4: Time 2051 | Cost 413
+  Sol 5: Time 2001 | Cost 464
+  Sol 6: Time 1913 | Cost 555
+Execution time: 176 ms
+---------------------------------------------
+Execution 10 Pareto Optimal Solutions:
+  Sol 1: Time 1789 | Cost 442
+  Sol 2: Time 1768 | Cost 448
+  Sol 3: Time 1762 | Cost 450
+  Sol 4: Time 1739 | Cost 450
+  Sol 5: Time 1739 | Cost 490
+  Sol 6: Time 1694 | Cost 492
+  Sol 7: Time 1675 | Cost 495
+  Sol 8: Time 1672 | Cost 496
+  Sol 9: Time 1667 | Cost 496
+Execution time: 158 ms
+---------------------------------------------
+Execution 11 Pareto Optimal Solutions:
+  Sol 1: Time 1859 | Cost 492
+  Sol 2: Time 1851 | Cost 514
+  Sol 3: Time 1802 | Cost 519
+  Sol 4: Time 1794 | Cost 541
+  Sol 5: Time 1778 | Cost 546
+  Sol 6: Time 1736 | Cost 551
+  Sol 7: Time 1717 | Cost 575
+  Sol 8: Time 1679 | Cost 578
+  Sol 9: Time 1678 | Cost 584
+  Sol 10: Time 1670 | Cost 587
+  Sol 11: Time 1636 | Cost 604
+  Sol 12: Time 1622 | Cost 611
+Execution time: 153 ms
+---------------------------------------------
+Execution 12 Pareto Optimal Solutions:
+  Sol 1: Time 1978 | Cost 296
+  Sol 2: Time 1928 | Cost 297
+  Sol 3: Time 1851 | Cost 380
+  Sol 4: Time 1834 | Cost 401
+  Sol 5: Time 1801 | Cost 415
+  Sol 6: Time 1780 | Cost 543
+  Sol 7: Time 1726 | Cost 649
+  Sol 8: Time 1726 | Cost 650
+  Sol 9: Time 1706 | Cost 654
+  Sol 10: Time 1689 | Cost 664
+Execution time: 154 ms
+---------------------------------------------
+Execution 13 Pareto Optimal Solutions:
+  Sol 1: Time 2036 | Cost 406
+  Sol 2: Time 1999 | Cost 423
+  Sol 3: Time 1946 | Cost 437
+  Sol 4: Time 1826 | Cost 455
+  Sol 5: Time 1799 | Cost 465
+Execution time: 154 ms
+---------------------------------------------
+Execution 14 Pareto Optimal Solutions:
+  Sol 1: Time 2119 | Cost 407
+  Sol 2: Time 2115 | Cost 413
+  Sol 3: Time 1953 | Cost 416
+  Sol 4: Time 1834 | Cost 434
+  Sol 5: Time 1748 | Cost 452
+Execution time: 155 ms
+---------------------------------------------
+Execution 15 Pareto Optimal Solutions:
+  Sol 1: Time 2086 | Cost 449
+  Sol 2: Time 2066 | Cost 466
+  Sol 3: Time 1958 | Cost 470
+  Sol 4: Time 1867 | Cost 501
+  Sol 5: Time 1847 | Cost 511
+  Sol 6: Time 1839 | Cost 516
+  Sol 7: Time 1817 | Cost 523
+  Sol 8: Time 1802 | Cost 524
+  Sol 9: Time 1717 | Cost 530
+  Sol 10: Time 1709 | Cost 535
+Execution time: 154 ms
+---------------------------------------------

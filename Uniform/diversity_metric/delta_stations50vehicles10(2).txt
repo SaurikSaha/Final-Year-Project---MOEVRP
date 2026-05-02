@@ -1,0 +1,18 @@
+Execution 1 Delta: 1.042118
+Execution 2 Delta: 0.946824
+Execution 3 Delta: 0.728375
+Execution 4 Delta: 0.854621
+Execution 5 Delta: 0.665567
+Execution 6 Delta: 0.795901
+Execution 7 Delta: 0.769525
+Execution 8 Delta: 0.840528
+Execution 9 Delta: 1.000565
+Execution 10 Delta: 0.896365
+Execution 11 Delta: 0.830878
+Execution 12 Delta: 0.888078
+Execution 13 Delta: 0.837690
+Execution 14 Delta: 0.843855
+Execution 15 Delta: 0.795576
+---------------------------------------------
+Average Diversity Metric (15 Runs): 0.849098
+

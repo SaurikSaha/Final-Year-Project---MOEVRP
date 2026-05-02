@@ -1,0 +1,18 @@
+Execution 1 SM1: 221.2871
+Execution 2 SM1: 132.8345
+Execution 3 SM1: 141.1559
+Execution 4 SM1: 339.2418
+Execution 5 SM1: 164.2346
+Execution 6 SM1: 580.9320
+Execution 7 SM1: 262.6880
+Execution 8 SM1: 167.1945
+Execution 9 SM1: 438.3081
+Execution 10 SM1: 152.0691
+Execution 11 SM1: 242.1177
+Execution 12 SM1: 237.9244
+Execution 13 SM1: 155.0290
+Execution 14 SM1: 239.4264
+Execution 15 SM1: 177.2258
+---------------------------------------------
+Average Spread Metric 1 (15 Runs): 243.4446
+
